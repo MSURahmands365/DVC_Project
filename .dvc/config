@@ -1,0 +1,4 @@
+[core]
+    remote = remotelocation
+['remote "remotelocation"']
+    url = ../S3
