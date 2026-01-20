@@ -6,10 +6,15 @@ data={'Name':['Ali','Fatima','Zaid','Tariq'],
       'City':['Gujrat','Islamabad','Karachi','Lahore']
   
 }
-df=pd.DataFrame(data)
-new_row_loc={"Name":"v2","Age":18,"City":"Rawalpindi"}
-df.loc[len(df.index)]=new_row_loc
+# 2nd Version
+# df=pd.DataFrame(data)
+# new_row_loc={"Name":"v2","Age":18,"City":"Rawalpindi"}
+# df.loc[len(df.index)]=new_row_loc
 
+# 3rd Version 
+df=pd.DataFrame(data)
+new_row_loc={"Name":"V3","Age":28,"City":"Rawalakot"}
+df.loc[len(df.index)]=new_row_loc
 data_dir='data'
 os.makedirs(data_dir, exist_ok=True)
 
